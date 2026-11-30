@@ -29,14 +29,14 @@
   flex-wrap: wrap;
   margin-bottom: clamp(3.75rem, calc(7 * var(--canvas-i)), 6.25rem);
   color: var(--faint);
-  font-size: 0.6875rem;
+  font-size: var(--editorial-label);
   line-height: 1.7;
   letter-spacing: 0.045em;
 }
 .ach-back {
   color: var(--muted);
   font-family: 'DM Sans', sans-serif;
-  font-size: 0.8125rem;
+  font-size: var(--editorial-small);
   font-weight: 700;
   letter-spacing: 0;
 }
@@ -54,7 +54,7 @@
 }
 .ach-kicker {
   color: var(--signature);
-  font-size: 0.6875rem;
+  font-size: var(--editorial-label);
   font-weight: 500;
   letter-spacing: 0.07em;
   line-height: 1.8;
@@ -80,7 +80,7 @@
 .ach-intro {
   color: var(--muted);
   max-width: 45.625rem;
-  font-size: 1.0625rem;
+  font-size: 1.125rem;
   line-height: 1.83;
   margin: 0;
 }
@@ -92,7 +92,7 @@
   display: block;
   margin-bottom: 1.25rem;
   color: var(--signature);
-  font-size: 0.625rem;
+  font-size: var(--editorial-label);
   letter-spacing: 0.08em;
 }
 .ach-hero-aside > div {
@@ -188,7 +188,7 @@
   justify-content: space-between;
   gap: 0.9375rem;
   color: var(--faint);
-  font-size: 0.6875rem;
+  font-size: var(--editorial-label);
   letter-spacing: 0.06em;
   margin-bottom: 2rem;
 }
@@ -196,7 +196,7 @@
   color: var(--signature);
 }
 .ach-feature-event {
-  font-size: 0.75rem;
+  font-size: var(--editorial-small);
   color: var(--muted);
   letter-spacing: 0.035em;
   line-height: 1.65;
@@ -244,7 +244,7 @@
 .ach-action {
   font-family: 'DM Sans', sans-serif;
   color: var(--fg);
-  font-size: 0.75rem;
+  font-size: var(--editorial-small);
   font-weight: 700;
   line-height: 1.7;
   border-bottom: 1px solid var(--signature);
@@ -306,7 +306,7 @@
 .ach-row-event > span {
   display: block;
   color: var(--faint);
-  font-size: 0.6875rem;
+  font-size: var(--editorial-label);
   line-height: 1.65;
 }
 .ach-row-result {
@@ -360,7 +360,7 @@
 }
 .ach-source-note {
   color: var(--faint);
-  font-size: 0.6875rem;
+  font-size: var(--editorial-label);
   line-height: 1.85;
   max-width: 50rem;
   margin: 1.6875rem 0 0;
@@ -451,7 +451,7 @@
     font-size: clamp(2.6875rem, calc(10 * var(--canvas-i)), 3.875rem);
   }
   .ach-intro {
-    font-size: 1rem;
+    font-size: 1.125rem;
   }
   .ach-jump {
     display: flex;

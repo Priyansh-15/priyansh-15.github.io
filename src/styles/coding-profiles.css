@@ -23,14 +23,14 @@
   flex-wrap: wrap;
   gap: 0.8125rem;
   color: var(--faint);
-  font-size: 0.6875rem;
+  font-size: var(--editorial-label);
   letter-spacing: 0.04em;
   line-height: 1.65;
   margin-bottom: clamp(3.625rem, calc(7 * var(--canvas-i)), 7rem);
 }
 .coding-return {
   font-family: 'DM Sans', sans-serif;
-  font-size: 0.8125rem;
+  font-size: var(--editorial-small);
   font-weight: 700;
   letter-spacing: 0;
   color: var(--muted);
@@ -41,7 +41,7 @@
 }
 .coding-kicker {
   color: var(--signature);
-  font-size: 0.6875rem;
+  font-size: var(--editorial-label);
   letter-spacing: 0.085em;
   line-height: 1.7;
   margin-bottom: 1.4375rem;
@@ -73,7 +73,7 @@
 }
 .coding-lede {
   color: var(--muted);
-  font-size: 1.125rem;
+  font-size: 1.1875rem;
   line-height: 1.82;
   max-width: 48.125rem;
   margin: 0;
@@ -103,7 +103,7 @@
   padding-top: 1.0625rem;
   margin: 0.875rem 0 0;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: var(--editorial-small);
   line-height: 1.75;
 }
 .coding-intro-rule {
@@ -190,13 +190,13 @@
 }
 .coding-profile-main > span {
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: var(--editorial-small);
   line-height: 1.7;
   overflow-wrap: anywhere;
 }
 .coding-profile-focus {
   color: var(--faint);
-  font-size: 0.625rem;
+  font-size: var(--editorial-label);
   line-height: 1.7;
   letter-spacing: 0.07em;
   justify-self: start;
@@ -209,7 +209,7 @@
 }
 .coding-directory-note {
   color: var(--faint);
-  font-size: 0.6875rem;
+  font-size: var(--editorial-label);
   line-height: 1.85;
   max-width: 51.25rem;
   margin: 1.6875rem 0 0;
@@ -249,7 +249,7 @@
   display: inline-flex;
   align-items: center;
   gap: 1.5rem;
-  font-size: 0.8125rem;
+  font-size: var(--editorial-small);
   font-weight: 700;
   border-bottom: 1px solid var(--signature);
   padding: 0.4375rem 0;
@@ -315,7 +315,7 @@
     font-size: clamp(2.75rem, calc(10 * var(--canvas-i)), 3.875rem);
   }
   .coding-lede {
-    font-size: 1rem;
+    font-size: 1.1875rem;
   }
   .coding-hero-aside {
     flex-wrap: wrap;
@@ -354,9 +354,9 @@
     grid-template-columns: 1.5rem minmax(0, 1fr) 1.25rem;
   }
   .coding-profile-main > span {
-    font-size: 0.6875rem;
+    font-size: var(--editorial-small);
   }
   .coding-profile-focus {
-    font-size: 0.5625rem;
+    font-size: var(--editorial-label);
   }
 }
