@@ -16,6 +16,12 @@
     var(--canvas-max-width)
   );
   --canvas-surround: #07080a;
+  --editorial-copy: 1.0625rem;
+  --editorial-small: 0.875rem;
+  --editorial-label: 0.75rem;
+  --editorial-gap: 1.125rem;
+  --editorial-leading: 1.75;
+  --editorial-project-title: 2.5rem;
   font-size: clamp(100%, 2.083333vw, 133.333333%);
 }
 

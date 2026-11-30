@@ -140,7 +140,7 @@
 }
 .coding-directory-heading > p {
   color: var(--muted);
-  font-size: 0.9375rem;
+  font-size: var(--editorial-copy);
   line-height: 1.82;
   margin: 0 0 0.3125rem;
   max-width: 27.5rem;
@@ -234,7 +234,7 @@
 }
 .coding-next-grid > div:first-child > p:last-child {
   color: var(--muted);
-  font-size: 0.9375rem;
+  font-size: var(--editorial-copy);
   line-height: 1.83;
   max-width: 41.25rem;
   margin: 0;
