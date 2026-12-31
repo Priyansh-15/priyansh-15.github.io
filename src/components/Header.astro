@@ -1,4 +1,6 @@
 ---
+import { site } from '../data/site';
+
 const navigationItems = [
   { label: 'Work', href: '/#work' },
   { label: 'About', href: '/#about' },
@@ -19,7 +21,7 @@ const navigationItems = [
       {navigationItems.map(({ href, label }) => (
         <a href={href}>{label}</a>
       ))}
-      <a href="/Priyansh_Sharma_Resume.pdf" target="_blank" rel="noopener noreferrer">
+      <a href={site.resume} target="_blank" rel="noopener noreferrer">
         Résumé
       </a>
     </nav>
@@ -79,7 +81,7 @@ const navigationItems = [
     {navigationItems.map(({ href, label }) => (
       <a href={href}>{label}</a>
     ))}
-    <a href="/Priyansh_Sharma_Resume.pdf" target="_blank" rel="noopener noreferrer">
+    <a href={site.resume} target="_blank" rel="noopener noreferrer">
       Résumé
     </a>
   </nav>
